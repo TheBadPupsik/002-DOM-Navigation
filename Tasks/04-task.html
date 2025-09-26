@@ -67,16 +67,16 @@
         */
 
         let colorChange = document.querySelectorAll("#statsTable td:nth-child(2)");
+        
 
         for (const td of colorChange) {
-            let row = td.parentElement;
             let value = parseFloat(td.textContent);
-
+            
             if (value >= 100) {
-                row.style.backgroundColor = "lightgreen";
+                td.style.backgroundColor = "lightgreen";
             }
             else {
-                row.style.backgroundColor = "red";
+                td.style.backgroundColor = "red";
             }
         }
 
